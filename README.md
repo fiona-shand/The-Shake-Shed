@@ -17,6 +17,16 @@ Publish, and the site shows the change on the next refresh, with no redeploy.
 
 Some text, such as the intro, the stockists and the footer, is still in the code.
 
+## How I built this
+
+The main choices, and why:
+
+- **An editor instead of code changes.** The menu changes, so the owner can update it without me.
+- **A guide for the owner.** The handover matters as much as the site, so it has [instructions in plain English](docs/EMMA.md).
+- **Not everything is editable.** The intro, stockists and footer are still in the code.
+
+I used Cursor as an AI coding assistant.
+
 ## Stack
 
 React · TypeScript · Vite · Sanity · Vercel
