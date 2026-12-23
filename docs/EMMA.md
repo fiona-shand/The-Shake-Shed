@@ -8,7 +8,7 @@ No code. No Cursor. Just this link.
 
 Bookmark it. Use it from your phone or laptop.
 
-(If that link doesn’t work yet, ask Fiona to run the one-time setup in the README — “Deploy Studio for remote editing”.)
+(If that link doesn’t work yet, ask Fiona to run the one-time setup in SETUP.md — “Deploy Studio for remote editing”.)
 
 ---
 
